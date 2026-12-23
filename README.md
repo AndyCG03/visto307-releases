@@ -36,6 +36,7 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 - **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, puedes pedir ayuda.
 - **Contesta.** La gente que quiere a Vera te escribe a ti. Puedes decir la verdad, mentir o callarte, y se acordarán.
 - **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
+- **Busca y apunta.** Los chats tienen buscador, y en Notas puedes escribir lo que quieras recordar.
 - **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
 - **Vuelve a empezar.** Hay finales que cambian la partida siguiente.
 
@@ -44,11 +45,12 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 | | |
 | --- | --- |
 | **5 capítulos** | Alrededor de una hora por partida |
-| **13 finales** | Dependen de lo que descubras y de lo que decidas |
+| **15 finales** | Dependen de lo que descubras y de lo que decidas |
+| **11 acertijos** | Se resuelven leyendo con atención, no probando |
 | **Grabaciones con voz** | En español y en inglés |
 | **Aplicaciones nuevas** | El teléfono se va abriendo a medida que avanzas |
 | **Miedo sin trampas** | Sin sangre y sin subidas bruscas de volumen |
-| **Para jugar a tu manera** | Subtítulos de todo lo que suena, letra más grande, menos movimiento y sin vibración |
+| **Para jugar a tu manera** | Subtítulos de todo lo que suena, letra más grande, más tiempo para contestar, menos movimiento y sin vibración |
 
 > [!TIP]
 > Se juega mejor de noche, con auriculares y sin leer nada más sobre la historia.
