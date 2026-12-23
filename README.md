@@ -6,7 +6,9 @@
 
 [![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)
 
-Terror psicológico para Android · En español · Para mayores de 16 años
+Terror psicológico para Android · En español y en inglés · Para mayores de 16 años
+
+**Español** · [English](README.en.md)
 
 </div>
 
@@ -31,7 +33,7 @@ El reloj del teléfono marca las 3:07. No va a pasar de ahí hasta que averigüe
 
 Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en la mano.
 
-- **Rebusca.** Mensajes, fotos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, puedes pedir ayuda.
+- **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, puedes pedir ayuda.
 - **Contesta.** La gente que quiere a Vera te escribe a ti. Puedes decir la verdad, mentir o callarte, y se acordarán.
 - **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
 - **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
@@ -43,6 +45,7 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 | --- | --- |
 | **5 capítulos** | Alrededor de una hora por partida |
 | **13 finales** | Dependen de lo que descubras y de lo que decidas |
+| **Grabaciones con voz** | En español y en inglés |
 | **Aplicaciones nuevas** | El teléfono se va abriendo a medida que avanzas |
 | **Miedo sin trampas** | Sin sangre y sin subidas bruscas de volumen |
 | **Para jugar a tu manera** | Subtítulos de todo lo que suena, letra más grande, menos movimiento y sin vibración |
@@ -62,7 +65,7 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 
 2. Ábrelo. Android te pedirá permiso para instalar aplicaciones de fuera de la tienda.
 
-Funciona desde Android 7.
+Funciona desde Android 7. El juego arranca en el idioma de tu teléfono y puedes cambiarlo en Ajustes.
 
 Es una versión de prueba, con todo el juego abierto y sin anuncios, y puede tener fallos. Si algo no va, cuéntalo en **[Issues](https://github.com/AndyCG03/visto307-releases/issues)** con el modelo de tu teléfono, y sin destripar la historia a los demás.
 
