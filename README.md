@@ -1,21 +1,82 @@
-<img src="icono.png" width="120" alt="Icono de Visto a las 3:07: una puerta entreabierta y una silueta">
+<div align="center">
 
-# Visto a las 3:07
+<img src="imagenes/portada.png" alt="Visto a las 3:07. El asiento de un autobús de noche; en la ventanilla mojada se refleja alguien con un teléfono en las manos">
 
-Terror psicológico para Android, en español.
+### Encuentras un teléfono en el último autobús. A las 3:07, alguien contesta.
 
-Encuentras el teléfono de Vera en el último autobús. Alguien le escribe cada noche a las 3:07 desde su propio número.
+[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/releases/tag/apk-de-prueba)
 
-## Descargar
+Terror psicológico para Android · En español · Para mayores de 16 años
 
-Ve a **[Releases](../../releases)** y elige el archivo para tu teléfono:
+</div>
 
-| Archivo | Para |
+---
+
+## La historia
+
+Es la madrugada del sábado y el autobús va casi vacío. En el asiento de al lado hay un teléfono. Es de **Vera**, y no se le ha caído.
+
+Su novio le pide que diga si ha llegado. Su madre no se duerme. Y en un chat que Vera tiene consigo misma, alguien le escribe algunas noches, siempre a la misma hora, **desde su propio número**.
+
+El reloj del teléfono marca las 3:07. No va a pasar de ahí hasta que averigües qué está ocurriendo.
+
+<div align="center">
+<img src="imagenes/bloqueo.webp" width="24%" alt="Pantalla de bloqueo a las 3:07 con avisos de Nico y de Mamá">
+<img src="imagenes/inicio.webp" width="24%" alt="Pantalla de inicio con una gata dormida y el pulso de Vera en directo">
+<img src="imagenes/mensajes.webp" width="24%" alt="Lista de mensajes de Vera">
+<img src="imagenes/chat.webp" width="24%" alt="Chat de Vera consigo misma, con mensajes dañados a las 3:07">
+</div>
+
+## Cómo se juega
+
+Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en la mano.
+
+- **Rebusca.** Mensajes, fotos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, puedes pedir ayuda.
+- **Contesta.** La gente que quiere a Vera te escribe a ti. Puedes decir la verdad, mentir o callarte, y se acordarán.
+- **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
+- **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
+- **Vuelve a empezar.** Hay finales que cambian la partida siguiente.
+
+## Qué vas a encontrar
+
+| | |
 | --- | --- |
-| `visto307-arm64-v8a.apk` | Casi todos los teléfonos desde 2017. **Si dudas, este** |
-| `visto307-armeabi-v7a.apk` | Teléfonos antiguos de 32 bits |
-| `visto307-x86_64.apk` | Emuladores |
+| **5 capítulos** | Alrededor de una hora por partida |
+| **13 finales** | Dependen de lo que descubras y de lo que decidas |
+| **Aplicaciones nuevas** | El teléfono se va abriendo a medida que avanzas |
+| **Miedo sin trampas** | Sin sangre y sin subidas bruscas de volumen |
+| **Para jugar a tu manera** | Subtítulos de todo lo que suena, letra más grande, menos movimiento y sin vibración |
 
-Android pedirá permiso para instalar aplicaciones de fuera de la tienda.
+> [!TIP]
+> Se juega mejor de noche, con auriculares y sin leer nada más sobre la historia.
 
-Es una versión de prueba. Mejor con auriculares y de noche. El juego trata temas duros y lo avisa al empezar.
+## Instalar
+
+1. Entra en **[la última versión](https://github.com/AndyCG03/visto307-releases/releases/tag/apk-de-prueba)** desde tu teléfono.
+2. Descarga el archivo que te toca:
+
+   | Archivo | Para |
+   | --- | --- |
+   | **`visto307-arm64-v8a.apk`** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
+   | `visto307-armeabi-v7a.apk` | Teléfonos antiguos de 32 bits |
+   | `visto307-x86_64.apk` | Emuladores |
+
+3. Ábrelo. Android te pedirá permiso para instalar aplicaciones de fuera de la tienda.
+
+Funciona desde Android 7.
+
+Es una versión de prueba, con todo el juego abierto y sin anuncios, y puede tener fallos. Si algo no va, cuéntalo en **[Issues](https://github.com/AndyCG03/visto307-releases/issues)** con el modelo de tu teléfono, y sin destripar la historia a los demás.
+
+## Antes de jugar
+
+> [!WARNING]
+> El juego trata la ansiedad, la vigilancia y la sensación de que alguien te observa, y hay una persona en peligro. Si lo pasas mal, sal cuando quieras: la partida se guarda sola.
+
+Es ficción. El teléfono, las personas y los mensajes son inventados, y el juego no lee nada de tu teléfono.
+
+<div align="center">
+<br>
+<img src="imagenes/icono.png" width="88" alt="Icono del juego: una puerta entreabierta y una silueta">
+<br>
+<sub>© 2026 AndyCG03. Todos los derechos reservados.</sub>
+</div>
