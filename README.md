@@ -4,7 +4,7 @@
 
 ### Encuentras un teléfono en el último autobús. A las 3:07, alguien contesta.
 
-[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/releases/tag/apk-de-prueba)
+[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)
 
 Terror psicológico para Android · En español · Para mayores de 16 años
 
@@ -52,16 +52,15 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 
 ## Instalar
 
-1. Entra en **[la última versión](https://github.com/AndyCG03/visto307-releases/releases/tag/apk-de-prueba)** desde tu teléfono.
-2. Descarga el archivo que te toca:
+1. Desde tu teléfono, toca el archivo que te corresponde para descargarlo:
 
    | Archivo | Para |
    | --- | --- |
-   | **`visto307-arm64-v8a.apk`** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
-   | `visto307-armeabi-v7a.apk` | Teléfonos antiguos de 32 bits |
-   | `visto307-x86_64.apk` | Emuladores |
+   | **[`visto307-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
+   | [`visto307-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-armeabi-v7a.apk) | Teléfonos antiguos de 32 bits |
+   | [`visto307-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-x86_64.apk) | Emuladores |
 
-3. Ábrelo. Android te pedirá permiso para instalar aplicaciones de fuera de la tienda.
+2. Ábrelo. Android te pedirá permiso para instalar aplicaciones de fuera de la tienda.
 
 Funciona desde Android 7.
 
