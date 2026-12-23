@@ -1,0 +1,39 @@
+# Publica en Releases los APK de la rama «apk». Se lanza al cambiar esa rama
+# (el archivo también está en ella) o a mano.
+name: Publicar en Releases
+on:
+  push:
+    branches: [apk]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: releases
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch apk "https://github.com/$GH_REPO.git" apk
+          cd apk
+          sha256sum -c SHA256.txt
+          n=$(grep -oE 'Compilación [0-9]+' README.md | grep -oE '[0-9]+')
+          tag=compilacion-$n
+          titulo="Visto a las 3:07 · compilación $n"
+          {
+            cat novedades.md 2> /dev/null || true
+            printf '\n### Descargar\n\n| Archivo | Para |\n| --- | --- |\n'
+            printf '| `visto307-arm64-v8a.apk` | Casi todos los teléfonos desde 2017. **Si dudas, este** |\n'
+            printf '| `visto307-armeabi-v7a.apk` | Teléfonos antiguos de 32 bits |\n'
+            printf '| `visto307-x86_64.apk` | Emuladores |\n\n'
+            printf 'Versión de prueba, con todo el juego abierto y sin anuncios. [Cómo instalar](https://github.com/%s#instalar) · [English](https://github.com/%s/blob/main/README.en.md#install)\n' "$GH_REPO" "$GH_REPO"
+          } > /tmp/notas.md
+          gh release view "$tag" > /dev/null 2>&1 ||
+            gh release create "$tag" --target main --title "$titulo" --notes-file /tmp/notas.md
+          gh release upload "$tag" visto307-*.apk SHA256.txt --clobber
+          gh release edit "$tag" --title "$titulo" --notes-file /tmp/notas.md --latest
