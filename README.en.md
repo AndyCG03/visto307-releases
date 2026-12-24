@@ -35,7 +35,9 @@ Everything happens inside Vera’s phone, and you use it as if you were holding 
 
 - **Search.** Messages, photos, videos, notes, recordings, mail and calls. The clues are in plain sight, but nobody points at them. If you get stuck, you can ask for help.
 - **Answer.** The people who love Vera are writing to you. You can tell the truth, lie or say nothing, and they will remember.
+- **Think before you reply.** Some decisions weigh a lot, and some of the worst ones sound kind.
 - **Notice how each person writes.** A comma can be a clue.
+- **Pick up the phone, or let it ring.** Someone may call you at any moment, and not answering is an answer too.
 - **Search and take notes.** You can search the chats, and write anything you want to remember in Notes.
 - **Watch her pulse.** Vera is wearing her watch, and what you do is felt at the other end.
 - **Start again.** Some endings change the next game, and part of the story only appears from the second one on.
