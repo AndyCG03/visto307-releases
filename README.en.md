@@ -38,6 +38,7 @@ Everything happens inside Vera’s phone, and you use it as if you were holding 
 - **Think before you reply.** Some decisions weigh a lot, and some of the worst ones sound kind.
 - **Notice how each person writes.** A comma can be a clue.
 - **Pick up the phone, or let it ring.** Someone may call you at any moment, and not answering is an answer too.
+- **Don’t miss anything.** Whatever you haven’t opened yet carries a blue dot.
 - **Search and take notes.** You can search the chats, and write anything you want to remember in Notes.
 - **Watch her pulse.** Vera is wearing her watch, and what you do is felt at the other end.
 - **Start again.** Some endings change the next game, and part of the story only appears from the second one on.
