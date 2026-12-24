@@ -18,7 +18,7 @@ Psychological horror for Android · In English and Spanish · Ages 16 and over
 
 It is the small hours of Saturday and the bus is almost empty. There is a phone on the seat beside you. It belongs to **Vera**, and she didn’t drop it.
 
-Her boyfriend is asking her to say she got home. Her mother can’t sleep. And in a chat Vera keeps with herself, someone writes to her some nights, always at the same time, **from her own number**.
+A friend is asking her to say she got home. Her mother can’t sleep. And in a chat Vera keeps with herself, someone writes to her some nights, always at the same time, **from her own number**.
 
 The clock on the phone says 3:07. It won’t move on until you find out what is happening.
 
@@ -38,15 +38,16 @@ Everything happens inside Vera’s phone, and you use it as if you were holding 
 - **Notice how each person writes.** A comma can be a clue.
 - **Search and take notes.** You can search the chats, and write anything you want to remember in Notes.
 - **Watch her pulse.** Vera is wearing her watch, and what you do is felt at the other end.
-- **Start again.** Some endings change the next game.
+- **Start again.** Some endings change the next game, and part of the story only appears from the second one on.
+- **Make sense of it.** Every ending can be understood in three ways, depending on the evidence you found, and comes with a timeline of everything you did.
 
 ## What you’ll find
 
 | | |
 | --- | --- |
-| **5 chapters** | About an hour per game |
-| **15 endings** | They depend on what you find out and what you decide |
-| **11 puzzles** | Solved by reading closely, not by trial and error |
+| **7 chapters** | About an hour per game. The last two only if you come back |
+| **21 endings** | They depend on what you find out and what you decide |
+| **12 puzzles** | Solved by reading closely, not by trial and error |
 | **Recordings with voices** | In English and in Spanish |
 | **New apps** | The phone opens up as you go |
 | **Fear without tricks** | No blood and no sudden jumps in volume |
