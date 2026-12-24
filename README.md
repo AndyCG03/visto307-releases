@@ -18,7 +18,7 @@ Terror psicológico para Android · En español y en inglés · Para mayores de 
 
 Es la madrugada del sábado y el autobús va casi vacío. En el asiento de al lado hay un teléfono. Es de **Vera**, y no se le ha caído.
 
-Su novio le pide que diga si ha llegado. Su madre no se duerme. Y en un chat que Vera tiene consigo misma, alguien le escribe algunas noches, siempre a la misma hora, **desde su propio número**.
+Un amigo le pide que diga si ha llegado. Su madre no se duerme. Y en un chat que Vera tiene consigo misma, alguien le escribe algunas noches, siempre a la misma hora, **desde su propio número**.
 
 El reloj del teléfono marca las 3:07. No va a pasar de ahí hasta que averigües qué está ocurriendo.
 
@@ -38,15 +38,16 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 - **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
 - **Busca y apunta.** Los chats tienen buscador, y en Notas puedes escribir lo que quieras recordar.
 - **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
-- **Vuelve a empezar.** Hay finales que cambian la partida siguiente.
+- **Vuelve a empezar.** Hay finales que cambian la partida siguiente, y una parte de la historia que solo aparece a partir de la segunda.
+- **Interprétalo.** Cada final tiene tres maneras de entenderse, según las pruebas que hayas encontrado, y una cronología con todo lo que hiciste.
 
 ## Qué vas a encontrar
 
 | | |
 | --- | --- |
-| **5 capítulos** | Alrededor de una hora por partida |
-| **15 finales** | Dependen de lo que descubras y de lo que decidas |
-| **11 acertijos** | Se resuelven leyendo con atención, no probando |
+| **7 capítulos** | Alrededor de una hora por partida. Los dos últimos, solo si vuelves |
+| **21 finales** | Dependen de lo que descubras y de lo que decidas |
+| **12 acertijos** | Se resuelven leyendo con atención, no probando |
 | **Grabaciones con voz** | En español y en inglés |
 | **Aplicaciones nuevas** | El teléfono se va abriendo a medida que avanzas |
 | **Miedo sin trampas** | Sin sangre y sin subidas bruscas de volumen |
