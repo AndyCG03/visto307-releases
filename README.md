@@ -41,15 +41,16 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 - **No te dejes nada.** Lo que falta por abrir lleva un punto azul.
 - **Busca y apunta.** Los chats tienen buscador, y en Notas puedes escribir lo que quieras recordar.
 - **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
-- **Vuelve a empezar.** Hay finales que cambian la partida siguiente, y una parte de la historia que solo aparece a partir de la segunda.
+- **Mira cuando te lo pidan.** A veces alguien necesita que abras una aplicación y le digas qué ves. Puedes contárselo o mentir.
+- **Vuelve a empezar.** Hay finales que cambian la partida siguiente.
 - **Interprétalo.** Cada final tiene tres maneras de entenderse, según las pruebas que hayas encontrado, y una cronología con todo lo que hiciste.
 
 ## Qué vas a encontrar
 
 | | |
 | --- | --- |
-| **7 capítulos** | Alrededor de una hora por partida. Los dos últimos, solo si vuelves |
-| **21 finales** | Dependen de lo que descubras y de lo que decidas |
+| **7 capítulos** | Alrededor de una hora por partida |
+| **9 finales** | Dependen de lo que descubras y de lo que decidas |
 | **12 acertijos** | Se resuelven leyendo con atención, no probando |
 | **Grabaciones con voz** | En español y en inglés |
 | **Aplicaciones nuevas** | El teléfono se va abriendo a medida que avanzas |
@@ -78,7 +79,7 @@ Es una versión de prueba, con todo el juego abierto y sin anuncios, y puede ten
 ## Antes de jugar
 
 > [!WARNING]
-> El juego trata la ansiedad, la vigilancia y la sensación de que alguien te observa, y hay una persona en peligro. Si lo pasas mal, sal cuando quieras: la partida se guarda sola.
+> El juego trata la ansiedad, la vigilancia, la muerte y la sensación de que alguien te observa, y hay una persona en peligro. Si lo pasas mal, sal cuando quieras: la partida se guarda sola.
 
 Es ficción. El teléfono, las personas y los mensajes son inventados, y el juego no lee nada de tu teléfono.
 

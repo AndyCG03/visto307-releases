@@ -41,15 +41,16 @@ Everything happens inside Vera’s phone, and you use it as if you were holding 
 - **Don’t miss anything.** Whatever you haven’t opened yet carries a blue dot.
 - **Search and take notes.** You can search the chats, and write anything you want to remember in Notes.
 - **Watch her pulse.** Vera is wearing her watch, and what you do is felt at the other end.
-- **Start again.** Some endings change the next game, and part of the story only appears from the second one on.
+- **Look when they ask you to.** Sometimes someone needs you to open an app and tell them what you see. You can tell them, or lie.
+- **Start again.** Some endings change the next game.
 - **Make sense of it.** Every ending can be understood in three ways, depending on the evidence you found, and comes with a timeline of everything you did.
 
 ## What you’ll find
 
 | | |
 | --- | --- |
-| **7 chapters** | About an hour per game. The last two only if you come back |
-| **21 endings** | They depend on what you find out and what you decide |
+| **7 chapters** | About an hour per game |
+| **9 endings** | They depend on what you find out and what you decide |
 | **12 puzzles** | Solved by reading closely, not by trial and error |
 | **Recordings with voices** | In English and in Spanish |
 | **New apps** | The phone opens up as you go |
@@ -78,7 +79,7 @@ This is a test version, with the whole game open and no ads, and it may have bug
 ## Before you play
 
 > [!WARNING]
-> The game deals with anxiety, surveillance and the feeling of being watched, and there is a person in danger. If it gets too much, leave whenever you like: the game saves itself.
+> The game deals with anxiety, surveillance, death and the feeling of being watched, and there is a person in danger. If it gets too much, leave whenever you like: the game saves itself.
 
 It is fiction. The phone, the people and the messages are made up, and the game reads nothing from your phone.
 
