@@ -4,7 +4,7 @@
 
 ### You find a phone on the last bus. At 3:07, someone answers.
 
-[![Download](https://img.shields.io/badge/Download-Android%20APK-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)
+[![Download](https://img.shields.io/badge/Download-Android%20APK-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-arm64-v8a.apk)
 
 Psychological horror for Android · In English and Spanish · Ages 16 and over
 
@@ -66,11 +66,26 @@ Everything happens inside Vera’s phone, and you use it as if you were holding 
 
    | File | For |
    | --- | --- |
-   | **[`visto307-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)** | Almost every phone since 2017. **If in doubt, this one** |
-   | [`visto307-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-armeabi-v7a.apk) | Old 32-bit phones |
-   | [`visto307-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-x86_64.apk) | Emulators |
+   | **[`visto307-21-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-arm64-v8a.apk)** | Almost every phone since 2017. **If in doubt, this one** |
+   | [`visto307-21-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-armeabi-v7a.apk) | Old 32-bit phones. It won’t work on new ones |
+   | [`visto307-21-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-x86_64.apk) | Emulators |
 
 2. Open it. Android will ask for permission to install apps from outside the store.
+
+<details>
+<summary><b>It won’t install?</b></summary>
+
+| What your phone says | What to do |
+| --- | --- |
+| **App not installed** | You’ve probably opened an older version. Check that the number in the file name matches the one above, delete the others from Downloads and open it again |
+| **App isn’t compatible with your phone** | You downloaded a different file. On many new phones, such as every Pixel since the 7, only the one with `arm64` works |
+| **Play Protect** blocks it | “More details”, then “Install anyway”. It warns you because the game isn’t on Google Play yet |
+| **Unverified developer** | In some countries, Android asks you to allow apps from unverified developers in your phone’s settings first, and it may make you wait a day |
+| Not enough space | Free up about 300 MB |
+
+If none of this helps, uninstall the game and install it again. That does delete your saved game and the endings you’ve seen.
+
+</details>
 
 It works from Android 7. The game starts in your phone’s language, and you can change it in Settings.
 

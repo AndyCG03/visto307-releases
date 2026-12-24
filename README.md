@@ -4,7 +4,7 @@
 
 ### Encuentras un teléfono en el último autobús. A las 3:07, alguien contesta.
 
-[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)
+[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-arm64-v8a.apk)
 
 Terror psicológico para Android · En español y en inglés · Para mayores de 16 años
 
@@ -66,11 +66,26 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 
    | Archivo | Para |
    | --- | --- |
-   | **[`visto307-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-arm64-v8a.apk)** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
-   | [`visto307-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-armeabi-v7a.apk) | Teléfonos antiguos de 32 bits |
-   | [`visto307-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/raw/apk/visto307-x86_64.apk) | Emuladores |
+   | **[`visto307-21-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-arm64-v8a.apk)** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
+   | [`visto307-21-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-armeabi-v7a.apk) | Teléfonos antiguos de 32 bits. No sirve en los nuevos |
+   | [`visto307-21-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-21/visto307-21-x86_64.apk) | Emuladores |
 
 2. Ábrelo. Android te pedirá permiso para instalar aplicaciones de fuera de la tienda.
+
+<details>
+<summary><b>¿No se instala?</b></summary>
+
+| Lo que dice el teléfono | Qué hacer |
+| --- | --- |
+| **No se ha instalado la aplicación** | Seguramente has abierto una versión anterior. Mira que el número del archivo sea el de arriba, borra los demás de Descargas y ábrelo otra vez |
+| **No es compatible con tu teléfono** | Has bajado otro archivo. En muchos teléfonos nuevos, como los Pixel desde el 7, solo sirve el que lleva `arm64` |
+| **Play Protect** la bloquea | «Más detalles» y «Instalar de todas formas». Avisa porque el juego todavía no está en Google Play |
+| **Desarrollador sin verificar** | En algunos países, Android pide activar antes las aplicaciones de desarrolladores sin verificar en los ajustes del teléfono, y puede hacerte esperar un día |
+| No hay espacio | Deja libres unos 300 MB |
+
+Si nada de esto sirve, desinstala el juego y vuelve a instalarlo. Eso sí borra tu partida y los finales vistos.
+
+</details>
 
 Funciona desde Android 7. El juego arranca en el idioma de tu teléfono y puedes cambiarlo en Ajustes.
 
