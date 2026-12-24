@@ -1,11 +1,10 @@
 ### Novedades
 
-- **La historia va más allá.** Dos capítulos nuevos, que solo aparecen a partir de la segunda partida, y seis finales más. Ya son 21.
-- **Una cronología en cada final.** Todo lo que hiciste, paso a paso, con lo que de verdad pesó marcado en azul. Se guarda y puedes releerla en Finales.
-- **Tres maneras de entender cada final**, con las pruebas que encontraste a favor de cada una. Tú decides con cuál te quedas.
-- **Las partidas siguientes cambian**, y quien ya ha visto un final puede empezar más adelante.
-- **Los saltos en el tiempo se entienden mejor.** Ahora se abren desde una aplicación del propio teléfono.
-- **Un acertijo nuevo** y más pistas repartidas desde el principio.
-- Revisión completa de fechas, horas, fotos y conversaciones, en español y en inglés.
+- **Te pueden llamar.** El teléfono suena de verdad, a pantalla completa. Puedes contestar, rechazar o dejar que suene, y se acordarán.
+- **Decidir pesa más.** Ganar no es difícil si juegas con cabeza, pero ya no te sobra el tiempo. Hay errores graves que lo ponen todo muy cuesta arriba, y algunos suenan amables.
+- **El final te dice por qué.** Lo que más pesó, a favor y en contra, sale explicado en la pantalla final.
+- **Las fotos, cuando te las pidan.** Ya no se mandan porque sí. Si envías la que no era, te lo dirán, cada uno a su manera.
+- **Conversaciones más lógicas.** Quien descubre que le has mentido tarda más en creerte.
+- **Créditos.** Un juego de Ing. Andy Clemente Gago.
 
-Si tenías una partida a medias de la versión anterior y no se abre, sigue desde **Capítulos** o empieza una nueva. Los finales vistos se conservan.
+Se puede instalar encima de la versión anterior. Si una partida a medias no se abre, sigue desde **Capítulos** o empieza una nueva. Los finales vistos se conservan.
