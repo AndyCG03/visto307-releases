@@ -24,16 +24,29 @@ jobs:
           sha256sum -c SHA256.txt
           n=$(grep -oE 'Compilación [0-9]+' README.md | grep -oE '[0-9]+')
           tag=compilacion-$n
+          # El número va en el nombre: con varias versiones en Descargas, abrir una vieja
+          # encima de la nueva da «no se ha instalado la aplicación».
+          mkdir -p ../salida
+          for f in visto307-*.apk; do cp "$f" "../salida/visto307-$n-${f#visto307-}"; done
+          (cd ../salida && sha256sum visto307-*.apk > SHA256.txt)
           titulo="Visto a las 3:07 · compilación $n"
           {
             cat novedades.md 2> /dev/null || true
             printf '\n### Descargar\n\n| Archivo | Para |\n| --- | --- |\n'
-            printf '| `visto307-arm64-v8a.apk` | Casi todos los teléfonos desde 2017. **Si dudas, este** |\n'
-            printf '| `visto307-armeabi-v7a.apk` | Teléfonos antiguos de 32 bits |\n'
-            printf '| `visto307-x86_64.apk` | Emuladores |\n\n'
-            printf 'Versión de prueba, con todo el juego abierto y sin anuncios. [Cómo instalar](https://github.com/%s#instalar) · [English](https://github.com/%s/blob/main/README.en.md#install)\n' "$GH_REPO" "$GH_REPO"
+            printf '| `visto307-%s-arm64-v8a.apk` | Casi todos los teléfonos desde 2017. **Si dudas, este** |\n' "$n"
+            printf '| `visto307-%s-armeabi-v7a.apk` | Teléfonos antiguos de 32 bits. No sirve en los nuevos |\n' "$n"
+            printf '| `visto307-%s-x86_64.apk` | Emuladores |\n\n' "$n"
+            printf 'Versión de prueba, con todo el juego abierto y sin anuncios. [Cómo instalar y qué hacer si no se instala](https://github.com/%s#instalar) · [English](https://github.com/%s/blob/main/README.en.md#install)\n' "$GH_REPO" "$GH_REPO"
           } > /tmp/notas.md
           gh release view "$tag" > /dev/null 2>&1 ||
             gh release create "$tag" --target main --title "$titulo" --notes-file /tmp/notas.md
-          gh release upload "$tag" visto307-*.apk SHA256.txt --clobber
+          gh release upload "$tag" ../salida/* --clobber
           gh release edit "$tag" --title "$titulo" --notes-file /tmp/notas.md --latest
+          # Los enlaces de la portada apuntan siempre a la última.
+          git clone -q --depth 1 --branch main "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO.git" ../main
+          cd ../main
+          sed -i -E "s#compilacion-[0-9]+/visto307-[0-9]+-#$tag/visto307-$n-#g; s#visto307-[0-9]+-(arm64|armeabi|x86)#visto307-$n-\1#g" README.md README.en.md
+          git diff --quiet && exit 0
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git commit -qam "Enlaces de la compilación $n"
+          git push -q origin main
