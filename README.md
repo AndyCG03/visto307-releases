@@ -35,7 +35,9 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 
 - **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, puedes pedir ayuda.
 - **Contesta.** La gente que quiere a Vera te escribe a ti. Puedes decir la verdad, mentir o callarte, y se acordarán.
+- **Piensa antes de responder.** Hay decisiones que pesan mucho, y algunas de las peores suenan amables.
 - **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
+- **Atiende la llamada, o déjala sonar.** Te pueden llamar en cualquier momento, y no contestar también es una respuesta.
 - **Busca y apunta.** Los chats tienen buscador, y en Notas puedes escribir lo que quieras recordar.
 - **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
 - **Vuelve a empezar.** Hay finales que cambian la partida siguiente, y una parte de la historia que solo aparece a partir de la segunda.
