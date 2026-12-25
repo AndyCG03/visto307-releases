@@ -33,23 +33,23 @@ El reloj del teléfono marca las 3:07. No va a pasar de ahí hasta que averigüe
 
 Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en la mano.
 
-- **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, puedes pedir ayuda.
+- **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, cada acertijo tiene sus pistas dentro, de menos a más clara.
 - **Contesta.** La gente que quiere a Vera te escribe a ti. Puedes decir la verdad, mentir o callarte, y se acordarán.
-- **Piensa antes de responder.** Hay decisiones que pesan mucho, y algunas de las peores suenan amables.
+- **Piensa antes de responder.** Hay decisiones que pesan mucho, y algunas de las peores suenan amables. De unas pocas no se vuelve: el juego te avisa antes.
 - **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
-- **Atiende la llamada, o déjala sonar.** Te pueden llamar en cualquier momento, y no contestar también es una respuesta.
+- **Atiende la llamada, o déjala sonar.** Te pueden llamar en cualquier momento, y no contestar también es una respuesta. Mientras hablas puedes seguir usando el teléfono.
 - **No te dejes nada.** Lo que falta por abrir lleva un punto azul.
-- **Busca y apunta.** Los chats tienen buscador, y en Notas puedes escribir lo que quieras recordar.
+- **Busca y apunta.** Lo que descubres se numera solo en una nota. Los chats tienen buscador, y puedes escribir tus propias notas.
 - **Mira su pulso.** Vera lleva puesto el reloj, y lo que haces se nota al otro lado.
 - **Mira cuando te lo pidan.** A veces alguien necesita que abras una aplicación y le digas qué ves. Puedes contárselo o mentir.
 - **Vuelve a empezar.** Hay finales que cambian la partida siguiente.
-- **Interprétalo.** Cada final tiene tres maneras de entenderse, según las pruebas que hayas encontrado, y una cronología con todo lo que hiciste.
+- **Interprétalo.** Cada final tiene tres maneras de entenderse, según las pruebas que hayas encontrado. Al acabar verás lo que decidiste en cada capítulo, qué has averiguado y dónde buscar lo que falta.
 
 ## Qué vas a encontrar
 
 | | |
 | --- | --- |
-| **7 capítulos** | Alrededor de una hora por partida |
+| **7 capítulos** | Entre una hora y hora y media por partida |
 | **9 finales** | Dependen de lo que descubras y de lo que decidas |
 | **12 acertijos** | Se resuelven leyendo con atención, no probando |
 | **Grabaciones con voz** | En español y en inglés |
