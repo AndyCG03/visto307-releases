@@ -4,7 +4,7 @@
 
 ### Encuentras un teléfono en el último autobús. A las 3:07, alguien contesta.
 
-[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-23/visto307-23-arm64-v8a.apk)
+[![Descargar](https://img.shields.io/badge/Descargar-APK%20para%20Android-5cc3ff?style=for-the-badge&logo=android&logoColor=0b1110&labelColor=e6ece4)](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-25/visto307-25-arm64-v8a.apk)
 
 Terror psicológico para Android · En español y en inglés · Para mayores de 16 años
 
@@ -66,9 +66,9 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 
    | Archivo | Para |
    | --- | --- |
-   | **[`visto307-23-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-23/visto307-23-arm64-v8a.apk)** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
-   | [`visto307-23-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-23/visto307-23-armeabi-v7a.apk) | Teléfonos antiguos de 32 bits. No sirve en los nuevos |
-   | [`visto307-23-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-23/visto307-23-x86_64.apk) | Emuladores |
+   | **[`visto307-25-arm64-v8a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-25/visto307-25-arm64-v8a.apk)** | Casi todos los teléfonos desde 2017. **Si dudas, este** |
+   | [`visto307-25-armeabi-v7a.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-25/visto307-25-armeabi-v7a.apk) | Teléfonos antiguos de 32 bits. No sirve en los nuevos |
+   | [`visto307-25-x86_64.apk`](https://github.com/AndyCG03/visto307-releases/releases/download/compilacion-25/visto307-25-x86_64.apk) | Emuladores |
 
 2. Ábrelo. Android te pedirá permiso para instalar aplicaciones de fuera de la tienda.
 
