@@ -1,15 +1,11 @@
 ### Novedades
 
-- **Se oye lo que antes solo se leía.** Más de treinta momentos que describían un ruido ahora suenan: un motor que se para, una sirena, unos timbres, un reloj de pared al otro lado de la línea.
-- **Alguien tararea.** Siempre la misma canción.
-
-Y todo lo de la compilación 23:
-
-- **Lo que escribes pesa más.** Quien está al otro lado recuerda tus mensajes, te los devuelve y actúa por ellos. Y si borra algo, se ve que lo ha borrado.
-- **Respuestas de las que no se vuelve.** Son pocas, y el juego te avisa antes.
-- **Tus pistas, numeradas,** en el orden en que las encuentras, y cada una dice para qué sirve.
-- **Acertijos marcados y con ayuda dentro.**
-- **Llamadas que se minimizan.** Puedes hablar y seguir mirando el teléfono.
-- **Todos los misterios tienen respuesta.** Al acabar ves qué has averiguado y dónde buscar lo que falta.
+- **Todas las llamadas tienen voz,** en español y en inglés.
+- **Notas de voz en los chats.** Se oyen sin salir de la conversación.
+- **Las fotos se pasan con el dedo,** y la primera que abras te explica cómo se miran.
+- **Toca la foto de alguien** para ver quién es.
+- **Más sonidos:** el teléfono cuando falla, respiraciones, una casa de noche.
+- **Los rótulos de lo que suena** tienen su propio sitio y ya no tapan nada.
+- **Mensajes más limpio:** no salen conversaciones vacías.
 
 Se puede instalar encima de la versión anterior, y los finales vistos se conservan.
