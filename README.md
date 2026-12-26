@@ -33,10 +33,10 @@ El reloj del teléfono marca las 3:07. No va a pasar de ahí hasta que averigüe
 
 Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en la mano.
 
-- **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las pistas están a la vista, pero nadie te las señala. Si te atascas, cada acertijo tiene sus pistas dentro, de menos a más clara.
+- **Rebusca.** Mensajes, fotos, vídeos, notas, grabaciones, correo y llamadas. Las fotos se pueden acercar y aclarar. Las pistas están a la vista, pero nadie te las señala. Si te atascas, cada acertijo tiene sus pistas dentro, de menos a más clara.
 - **Contesta.** La gente que quiere a Vera te escribe a ti. Puedes decir la verdad, mentir o callarte, y se acordarán.
 - **Piensa antes de responder.** Hay decisiones que pesan mucho, y algunas de las peores suenan amables. De unas pocas no se vuelve: el juego te avisa antes.
-- **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista.
+- **Fíjate en cómo escribe cada uno.** Una coma puede ser una pista. Toca su foto si no recuerdas quién es.
 - **Atiende la llamada, o déjala sonar.** Te pueden llamar en cualquier momento, y no contestar también es una respuesta. Mientras hablas puedes seguir usando el teléfono.
 - **No te dejes nada.** Lo que falta por abrir lleva un punto azul.
 - **Busca y apunta.** Lo que descubres se numera solo en una nota. Los chats tienen buscador, y puedes escribir tus propias notas.
@@ -52,7 +52,7 @@ Todo ocurre dentro del teléfono de Vera, y tú lo usas como si lo tuvieras en l
 | **7 capítulos** | Entre una hora y hora y media por partida |
 | **9 finales** | Dependen de lo que descubras y de lo que decidas |
 | **12 acertijos** | Se resuelven leyendo con atención, no probando |
-| **Grabaciones con voz** | En español y en inglés |
+| **Voces** | En todas las llamadas, en las grabaciones y en las notas de voz, en español y en inglés |
 | **Aplicaciones nuevas** | El teléfono se va abriendo a medida que avanzas |
 | **Miedo sin trampas** | Sin sangre y sin subidas bruscas de volumen |
 | **Para jugar a tu manera** | Subtítulos de todo lo que suena, letra más grande, más tiempo para contestar, menos movimiento y sin vibración |
