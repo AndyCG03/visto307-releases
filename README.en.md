@@ -33,10 +33,10 @@ The clock on the phone says 3:07. It won’t move on until you find out what is 
 
 Everything happens inside Vera’s phone, and you use it as if you were holding it.
 
-- **Search.** Messages, photos, videos, notes, recordings, mail and calls. The clues are in plain sight, but nobody points at them. If you get stuck, each puzzle has its own hints inside, from vague to clear.
+- **Search.** Messages, photos, videos, notes, recordings, mail and calls. You can zoom into photos and brighten them. The clues are in plain sight, but nobody points at them. If you get stuck, each puzzle has its own hints inside, from vague to clear.
 - **Answer.** The people who love Vera are writing to you. You can tell the truth, lie or say nothing, and they will remember.
 - **Think before you reply.** Some decisions weigh a lot, and some of the worst ones sound kind. There is no coming back from a few of them: the game warns you first.
-- **Notice how each person writes.** A comma can be a clue.
+- **Notice how each person writes.** A comma can be a clue. Tap their photo if you can’t remember who they are.
 - **Pick up the phone, or let it ring.** Someone may call you at any moment, and not answering is an answer too. You can keep using the phone while you talk.
 - **Don’t miss anything.** Whatever you haven’t opened yet carries a blue dot.
 - **Search and take notes.** What you find out is numbered in a note of its own. You can search the chats, and write your own notes.
@@ -52,7 +52,7 @@ Everything happens inside Vera’s phone, and you use it as if you were holding 
 | **7 chapters** | Between an hour and an hour and a half per game |
 | **9 endings** | They depend on what you find out and what you decide |
 | **12 puzzles** | Solved by reading closely, not by trial and error |
-| **Recordings with voices** | In English and in Spanish |
+| **Voices** | In every call, recording and voice note, in English and in Spanish |
 | **New apps** | The phone opens up as you go |
 | **Fear without tricks** | No blood and no sudden jumps in volume |
 | **Play it your way** | Captions for everything you hear, larger text, more time to answer, less movement and no vibration |
