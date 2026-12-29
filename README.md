@@ -12,8 +12,6 @@ Terror psicológico para Android · En español y en inglés · Para mayores de 
 
 </div>
 
----
-
 ## La historia
 
 Es la madrugada del sábado y el autobús va casi vacío. En el asiento de al lado hay un teléfono. Es de **Vera**, y no se le ha caído.
@@ -104,3 +102,10 @@ Es ficción. El teléfono, las personas y los mensajes son inventados, y el jueg
 <br>
 <sub>© 2026 AndyCG03. Todos los derechos reservados.</sub>
 </div>
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
